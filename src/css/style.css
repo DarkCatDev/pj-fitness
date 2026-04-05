@@ -1,0 +1,253 @@
+.hero {
+    display: flex;
+
+    flex-direction: column;
+    max-width: auto;
+    min-height: 20em;
+    height: fit-content;
+    background-image: url('../assets/pj-fitness.png');
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+
+    gap: 3.5em;
+}
+
+
+.navi{
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding-top: 0;
+    max-width: 100%;
+}
+
+.navi ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: gray;
+    padding: 0;
+    max-height: 8%;
+    margin-top: 0;
+    gap: 2.5em;
+    border-radius: 5em;
+    padding: 0.5em;
+}
+
+.navi li{
+    margin: 0 15px;
+    cursor: pointer;
+    list-style: none;
+}
+
+
+.c-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 2em;
+    gap: 2em;
+
+}
+
+
+.hero-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2em;
+    padding: 0 4em;
+}
+
+.hero-content h1 {
+    color: white;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin: .1em;
+}
+
+.hero-content p {
+    color: rgb(252, 252, 252);
+    font-weight: bold;
+    font-style: italic;
+    background-color: rgba(37, 37, 37, 0.705);
+    padding: 0 0.5em;
+}
+
+.img-class img{
+    width: 8em;
+}
+
+.c-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2em;
+    gap: 3em;
+    margin-bottom: 4em;
+}
+
+.c-section img {
+    width: 12em;
+}
+
+.box-container {
+    width: 32em;
+    height: 320px;
+    background-color: gray;
+    border-radius: .5em;
+    margin: 0;
+    padding: 2em;
+}
+
+.box-container h2 {
+    color: white;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin: 0;
+}
+.box h3 {
+    color: white;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.box p {
+    color: white;
+    font-family:'Courier New', Courier, monospace;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        display: flex;
+
+        flex-direction: column;
+        max-width: auto;
+        min-height: 15em;
+        height: fit-content;
+        background-image: url('../assets/pj-fitness.png');
+        background-size: cover;        
+        background-position: center;   
+        background-repeat: no-repeat;
+
+        gap: 3.5em;
+    }
+
+
+    .navi{
+        display: flex;
+        justify-content: center;
+        color: white;
+        padding-top: 0;
+        max-width: 100%;
+    }
+
+    .navi ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        background-color: gray;
+        padding: 0;
+        max-height: 8%;
+        margin-top: 0;
+        gap: 2.5em;
+        border-radius: 5em;
+        padding: 0.5em;
+    }
+
+    .navi li{
+        margin: 0 5px;
+        cursor: pointer;
+        list-style: none;
+    }
+
+
+    .c-section {
+        display: flex;
+        flex-direction: column;
+        margin-top: 1em;
+        gap: 1em;
+        width: 100%;
+    }
+
+
+    .hero-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1em;
+        padding: 0 4em;
+        margin: 0 0;
+    }
+
+    .hero-content h1 {
+        color: white;
+        font-family:'Courier New', Courier, monospace;
+        font-weight: bold;
+        margin: .1em;
+        font-size: .7em;
+    }
+
+    .hero-content p {
+        color: rgb(252, 252, 252);
+        font-weight: bold;
+        font-style: italic;
+        background-color: rgba(37, 37, 37, 0.705);
+        padding: 0 0.5em;
+        font-size: .5em;
+    }
+
+    .img-class img{
+        width: 2em;
+    }
+
+    .c-section {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2em;
+        gap: 3em;
+        margin-bottom: 4em;
+    }
+
+    .c-section img {
+        width: 5em;
+    }
+
+    .box-container {
+        width: 10em;
+        height: 6em;
+        background-color: gray;
+        border-radius: .5em;
+        margin: 0;
+        padding: .5em;
+    }
+
+    .box-container h2 {
+        color: white;
+        font-family:'Courier New', Courier, monospace;
+        font-weight: bold;
+        margin: 0;
+        font-size: .7em;
+    }
+    .box h3 {
+        color: white;
+        font-family:'Courier New', Courier, monospace;
+        font-weight: bold;
+        font-size: .7em;
+        margin: 0;
+    }
+
+    .box p {
+        color: white;
+        font-family:'Courier New', Courier, monospace;
+        font-size: .4em;
+        line-height: 2.5;
+    } 
+}
